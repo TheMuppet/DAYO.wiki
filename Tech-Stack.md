@@ -1,5 +1,3 @@
-# Tech Stack
-
 ## Deno <img src="https://img.shields.io/badge/-ffffff?style=flat-square&logo=Deno&logoColor=000000" />
 
 Dayo is built on the Deno runtime for TypeScript and JavaScript. Deno is well known for its security by default approach and default support for TypeScript. Which sets it apart from the Node.js runtime and the npm package manager. Especially the security practice was a leading factor for choosing Deno for this project.

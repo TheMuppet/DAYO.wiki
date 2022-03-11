@@ -8,7 +8,7 @@ This decision comes with a few drawbacks, as Deno has not yet the same amount of
 Choosing [Svelte](https://svelte.dev) as a frontend framework was easy. Since Deno comes with its integrated TypeScript compiler, we can simply build on top of it using Svelte keeping it consistent. Therefore less overhead and boilerplate is required, thus making the development experience more lightweight. 
 Svelte also simplifies the project structure and complexity because styling, content, and scripts are capsulated in one file per component.
 
-There is no first-party module for Deno but [snel](https://deno.land/x/snel) does the job.
+There is no first-party svelte module for Deno but [snel](https://deno.land/x/snel) does the job.
 
 ## MongoDB <img src="https://img.shields.io/badge/-47A248?style=flat-square&logo=MongoDB&logoColor=ffffff" />
 

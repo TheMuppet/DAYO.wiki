@@ -16,3 +16,6 @@ Searching through the Deno subreddit, we noticed there was no simple solution to
 
 ## Heroku <img src="https://img.shields.io/badge/-430098?style=flat-square&logo=heroku&logoColor=ffffff" />
 
+Last but not least, we want to host our project on some kind of platform, so DAYO will always be there to sweet'n your day. Our priority for the project was to use some service free of charge to host DAYO. On the other hand, it should provide great features such as good availability.
+One of the well-known players in that area is Heroku. It features PaaS for free and allows to run multiple apps from a single repo on GitHub. Although Heroku does not feature the Deno runtime out of the box, it is possible to create your own buildpacks to enable support. 
+I guess there are a few similar service providers such as Vercel, however, the experience we have with Heroku also supported our decision.

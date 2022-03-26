@@ -12,7 +12,8 @@ There is no first-party svelte module for Deno, but [snel](https://deno.land/x/s
 
 ## MongoDB <img src="https://img.shields.io/badge/-47A248?style=flat-square&logo=MongoDB&logoColor=ffffff" />
 
-Searching through the Deno subreddit, we noticed there was no simple solution to use a relational database. The support for NoSQL databases is more advanced, and most are open source as well. The decision to use [MongoDB](https://www.mongodb.com) is based on the fact that the development team has training using the technology. Also, the JSON-like data structure and interaction methods help make the project beginner-friendly for newer developers to join.
+The decision to use [MongoDB](https://www.mongodb.com) is based on the fact that the development team has the most experience using the technology. The JSON-like data structure and interaction methods help make the project beginner-friendly for newer developers to join.
+That being said, if you don't feel comfortable using MongoDB, you can simply plug 'n' play any database due to our persistence interface, simply implement the required functions, and you are good to go! 
 
 ## Heroku <img src="https://img.shields.io/badge/-430098?style=flat-square&logo=heroku&logoColor=ffffff" />
 
